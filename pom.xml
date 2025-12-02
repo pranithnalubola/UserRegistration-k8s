@@ -8,10 +8,17 @@
 		<version>4.0.0</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
+<<<<<<< HEAD
 	<groupId>com.new.K8sProject</groupId>
 	<artifactId>UserRegistration-k8s</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>UserRegistration-k8s</name>
+=======
+	<groupId>com.new.sampleProject</groupId>
+	<artifactId>Kubernetes-Spring-Project</artifactId>
+	<version>0.0.1-SNAPSHOT</version>
+	<name>Kubernetes-Spring-Project</name>
+>>>>>>> 2d79b6bddd6c845ffefd0ec014f822367fead488
 	<description>Demo project for MYSQL</description>
 	<url/>
 	<licenses>
